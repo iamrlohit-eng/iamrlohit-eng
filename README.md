@@ -11,85 +11,42 @@ Davangere, Karnataka, India
 
 ---
 
-> *"Building reliable, privacy-preserving AI systems—from grounded Retrieval-Augmented Generation (RAG) and tool-calling agents to multimodal document pipelines and edge computer vision."*
+> *"Building reliable, privacy-preserving AI systems—from grounded Retrieval-Augmented Generation (RAG) and tool-calling agents to multimodal learning pipelines."*
 
 ### 01 // ABOUT ME
 
-- 🎓 **Education:** Pursuing **B.E. in Artificial Intelligence & Machine Learning** at **Jain Institute of Technology, Davangere** *(2025 – 2029)*
-- 🔬 **Core Focus:** Full-stack LLM applications, multi-document RAG with vector stores, tool-calling agent loops, multimodal ML, and AI security/privacy
+- 🎓 **Education:** B.E. in Artificial Intelligence & Machine Learning — **Jain Institute of Technology, Davangere** *(2025 – 2029)*
+- 🔬 **Focus:** Full-stack LLM applications, multi-document RAG, tool-calling agents, and AI security
 - 🏆 **Hackathons:** **Top 30 Finalist** at **CodeBharat 2026** *(IIIT Dharwad — Team ALPHA)* & Participant at **IDEATION-26** *(BIET)*
-- 🤝 **Open To:** AI Engineering Internships, Junior AI Engineer roles, research collaborations, and hackathons
+- 🤝 **Open To:** AI Engineering Internships, research collaborations, and hackathons
 
 ---
 
-### 02 // TECHNICAL ARSENAL
+### 02 // FEATURED PROJECTS & NOTES HUB
 
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **AI, RAG & Agents** | `RAG` &nbsp;•&nbsp; `Embeddings (sentence-transformers)` &nbsp;•&nbsp; `LLM Tool Calling & Agent Loops` &nbsp;•&nbsp; `Prompt Engineering` &nbsp;•&nbsp; `Map-Reduce Summarization` |
-| **ML, Vision & Fine-Tuning** | `PyTorch` &nbsp;•&nbsp; `Hugging Face` &nbsp;•&nbsp; `Flan-T5 (LoRA)` &nbsp;•&nbsp; `YOLO` &nbsp;•&nbsp; `OpenCV` &nbsp;•&nbsp; `NumPy` &nbsp;•&nbsp; `Pandas` |
-| **LLM APIs & Local Inference** | `Groq` &nbsp;•&nbsp; `OpenRouter` &nbsp;•&nbsp; `Gemini` &nbsp;•&nbsp; `Ollama` |
-| **Languages** | `Python` &nbsp;•&nbsp; `JavaScript` &nbsp;•&nbsp; `TypeScript` &nbsp;•&nbsp; `Java` &nbsp;•&nbsp; `C` &nbsp;•&nbsp; `SQL` |
-| **Web, Backend & Tools** | `FastAPI` &nbsp;•&nbsp; `Flask` &nbsp;•&nbsp; `React 19` &nbsp;•&nbsp; `Next.js 15` &nbsp;•&nbsp; `Node.js` &nbsp;•&nbsp; `Express` &nbsp;•&nbsp; `Tailwind CSS` &nbsp;•&nbsp; `Streamlit` &nbsp;•&nbsp; `SQLite` &nbsp;•&nbsp; `Playwright` &nbsp;•&nbsp; `ESP32-CAM` &nbsp;•&nbsp; `Git` |
+Here are some of my featured engineering builds and my student study portal:
 
----
-
-### 03 // FEATURED AI & ENGINEERING PROJECTS
-
-#### 📧 AI Email Assistant
-> **Human-in-the-Loop Tool-Calling Email Agent**
-- Built an agent loop in which the model searches, reads, and drafts replies to real emails using tool calling.
-- Enforced strict safety boundaries requiring human approval before sending—the model can propose drafts but has no execution path to send emails autonomously.
-- **Stack:** `FastAPI` `Groq` `React`
-
-#### 📓 Chat With Your Notebook
-> **Persistent Multi-Document RAG Knowledge Base**
-- Built a multi-document RAG system backed by a persistent SQLite vector store using `sentence-transformers` embeddings.
-- Generates grounded answers with explicit citations pointing back to the exact source note.
-- **Stack:** `FastAPI` `sentence-transformers` `SQLite`
-
-#### 🛡️ Cognitive AI Dashboard
-> **Local-First Document Q&A & Hallucination Guardrail Workspace**
-- Built a secure document Q&A workspace that automatically scrubs personal data (PII) and secrets, cites source chunks, declines low-similarity questions, and supports offline LLM inference.
-- **Stack:** `React 19` `TypeScript` `Express` `Ollama` `RAG` `AI Security`
-
-#### 🔐 ConsentOS *(CodeBharat 2026 — Top 30)*
-> **DPDP Act-Inspired Privacy Governance & Audit Platform**
-- Engineered a privacy governance workspace featuring active consent enforcement, a SHA-256 hash-chained audit ledger, deterministic breach detection, and two-layer personal data erasure.
-- **Stack:** `Next.js 15` `TypeScript` `SQLite` `Python`
-
-#### 📚 Multimodal Academic ML Pipeline
-> **Text & Diagram Extraction/Synthesis for Engineering Courseware**
-- Developed an end-to-end ML pipeline that ingests textbooks and scanned handwritten notes to extract concepts and generate structured answers and diagrams.
-- **Stack:** `Python` `PyTorch` `Flan-T5 (LoRA)` `Streamlit`
-
-#### 📄 PDF Chatbot & 🎙️ Meeting Notes Summarizer
-> **Lightweight Vector Search & Map-Reduce Pipelines**
-- **PDF Chatbot:** Implemented local-embedding RAG with in-memory vector search to pass only relevant chunks to the LLM (`FastAPI`, `NumPy`, `Groq`, `React`).
-- **Meeting Notes Summarizer:** Added automatic chunked map-reduce summarization to condense long transcripts without context loss (`FastAPI`, `Groq`, `React`).
-
-#### 🚨 Border Intrusion Detection System (BIDS)
-> **AI + IoT Surveillance & Real-Time Alert Prototype**
-- Integrated computer vision object detection with multi-sensor hardware triggers for automated perimeter monitoring and instant threat alerts.
-- **Stack:** `ESP32-CAM` `YOLO` `OpenCV` `FastAPI` `Python`
-
----
-
-### 04 // ACADEMIC NOTES & STUDY VAULT
-
-*Quick-access hub of my B.E. (AI & ML) engineering notes, lab programs, and exam cheat sheets:*
-
-| Subject Code & Title | Topics Covered | Access Link |
+| Project | Description | Live Demo / Repo |
 | :--- | :--- | :--- |
-| **DSA** — Data Structures & Algorithms | C & Python implementations, trees, graphs, complexity | [**Open Notes ↗**](YOUR_NOTES_LINK_HERE) |
-| **DDCO** — Digital Design & Computer Org. | Boolean logic, combinational/sequential circuits, CPU | [**Open Notes ↗**](YOUR_NOTES_LINK_HERE) |
-| **JAVA** — Object-Oriented Programming | OOP principles, exception handling, multithreading, labs | [**Open Notes ↗**](YOUR_NOTES_LINK_HERE) |
-| **OS** — Operating Systems | Process scheduling, deadlocks, memory management | [**Open Notes ↗**](YOUR_NOTES_LINK_HERE) |
-| **M3** — Engineering Mathematics III | Transforms, numerical methods, formula cheat sheets | [**Open Notes ↗**](YOUR_NOTES_LINK_HERE) |
+| **JIT-AIML Notes Hub** | Course notes, lab programs, VTU schemes, and textbooks for AI & ML students. | [**View Website**](https://github.io) |
+| **Cognitive AI Dashboard** | Local-first workspace preventing hallucinations and data leaks using offline RAG & PII scrubbing. | 
+| **ConsentOS** | DPDP Act-inspired privacy governance platform with SHA-256 hash-chained consent audit logs. | 
+| **AI Email Assistant** | Human-in-the-loop tool-calling agent that searches, reads, and drafts email replies safely. |
+| **Chat With Your Notebook** | Persistent multi-document RAG system using SQLite vector storage and source citations. | 
+| **Multimodal Academic ML** | Extracts and generates text and diagrams from textbooks and handwritten notes (`Flan-T5 LoRA`). |
 
 ---
 
-### 05 // GITHUB ANALYTICS & ACTIVITY TELEMETRY
+### 03 // TECH I USE
+
+- **AI & RAG:** `RAG` • `Embeddings (sentence-transformers)` • `LLM Tool Calling` • `Map-Reduce Summarization` • `PyTorch` • `Flan-T5 (LoRA)`
+- **LLM APIs & Local:** `Groq` • `OpenRouter` • `Gemini` • `Ollama`
+- **Languages:** `Python` • `JavaScript` • `TypeScript` • `Java` • `C` • `SQL`
+- **Web & Tools:** `FastAPI` • `React 19` • `Next.js 15` • `Node.js` • `Express` • `Streamlit` • `SQLite` • `Tailwind CSS` • `Git`
+
+---
+
+### 04 // GITHUB ANALYTICS
 
 ```text
 ╭──────────────────────────────┬────────────────────────────────────────────╮
@@ -102,32 +59,17 @@ Davangere, Karnataka, India
 ╰──────────────────────────────┴────────────────────────────────────────────╯
 ```
 
-| Highlighted Repository | Focus Area | Repository Link |
-| :--- | :--- | :--- |
-| **`iamrlohit-eng/kissan`** | AgriTech / Rural AI Solution | [**View Repo ↗**](https://github.com) |
-| **`iamrlohit-eng/CodeBharath-Project`** | ConsentOS & DPDP Privacy Governance | [**View Repo ↗**](https://github.com) |
-| **`iamrlohit-eng/S2k26`** | Hackathon & Engineering Build | [**View Repo ↗**](https://github.com) |
-
 ---
 
-### 06 // CERTIFICATIONS & RECOGNITION
+### 05 // CERTIFICATIONS & MILESTONES
 
 <details>
-<summary><b>Click to expand verified credentials & milestones</b></summary>
+<summary><b>Click to expand verified credentials</b></summary>
 <br>
 
-- **NVIDIA Deep Learning Institute (DLI):** *Agentic AI Explained*
-- **Google Cloud:** *Introduction to Large Language Models*, *Prompt Design in Agent Platform*, *Responsible AI*, & *Introduction to Generative AI*
-- **Forage Job Simulations:** *Tata — GenAI Powered Data Analytics* & *Siemens Mobility — Commercial Project Manager*
+- **NVIDIA DLI:** *Agentic AI Explained*
+- **Google Cloud:** *Introduction to LLMs*, *Prompt Design in Agent Platform*, *Responsible AI*, & *Introduction to Generative AI*
+- **Forage:** *Tata — GenAI Powered Data Analytics* & *Siemens Mobility — Commercial Project Manager*
 - **LeetCode:** *Algorithm Deconstructor Badge*
-- **Hackathons:** *CodeBharat 2026 Top 30 (IIIT Dharwad)* & *IDEATION-26 (BIET)*
 
 </details>
-
----
-
-<div align="center">
-
-`[ STATUS: OPEN TO AI ENGINEERING INTERNSHIPS & COLLABORATIONS ]`
-
-</div>
