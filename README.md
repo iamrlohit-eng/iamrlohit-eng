@@ -26,9 +26,10 @@ Davangere, Karnataka, India
 
 Here are some of my featured engineering builds and my student study portal:
 
-| Project | Description | Live Demo / Repo |
-| :--- | :--- | :--- |
-| **JIT-AIML Notes Hub** | Course notes, lab programs, VTU schemes, and textbooks for AI & ML students. | [**View Website**](https://github.io) |
+| Project | Description |
+| :--- | :--- |
+
+| **JIT-AIML Notes Hub** | Course notes, lab programs, VTU schemes, and textbooks for AI & ML students. | [**View Website**](https://iamrlohit-eng.github.io/JITD-Notes/) |
 | **Cognitive AI Dashboard** | Local-first workspace preventing hallucinations and data leaks using offline RAG & PII scrubbing. | 
 | **ConsentOS** | DPDP Act-inspired privacy governance platform with SHA-256 hash-chained consent audit logs. | 
 | **AI Email Assistant** | Human-in-the-loop tool-calling agent that searches, reads, and drafts email replies safely. |
